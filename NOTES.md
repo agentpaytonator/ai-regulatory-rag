@@ -52,9 +52,22 @@ Known Limitations
 - Fixed-size chunking may split words and sentences.
 - Paragraph-aware chunking depends on the quality of the extracted paragraph boundries.
 - Oversized paragraphs may still be split in the middle of words of sentences.
-- Neighter strategy combines text across page boundries.
+- Neighbor strategy combines text across page boundries.
 - Chunk sizes are measured in characters rather than tokens.
 
 Observations
 - Paragraph-aware chunking generated 18 fewer chunks than fixed-size chunking. This represents a 12% reduction.
 - Retrieval evaluation will be needed to determine which strategy produces more relevant results.
+
+
+## Automated Testing
+
+Known Limitations
+- Tests currently depend on previously generated JSONL files.
+- Chunk ID stability testing regenerates and overwrites the processed chunk files.
+- Expected phrase testing verifies selected phrases rather than the entire document.
+- Metadata testing verifies field prescence and basic validity, but not exact source passage alignment.
+- Chunk sizes are measured in characters rather than tokens.
+
+Conclusion
+- All 6 automated tests passed, satisfying the extraction and chunking testing requirements. These tests give a basis for detecting regression when modifying the ingestion and chunking pipeline.
