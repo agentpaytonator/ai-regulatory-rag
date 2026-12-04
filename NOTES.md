@@ -71,3 +71,38 @@ Known Limitations
 
 Conclusion
 - All 6 automated tests passed, satisfying the extraction and chunking testing requirements. These tests give a basis for detecting regression when modifying the ingestion and chunking pipeline.
+
+
+## Save a Human-Readable Sample
+
+Implementation
+- Created src/export_samples.py to automatically select and export representative chunks from both chunking strategies.
+
+Sampling Method
+- Selected 5 fixed-size chunks and 5 paragraph-aware chunks.
+- Used evenly spaced indices to sample different parts of the document.
+- Used deterministic sampling to ensure reproducibility.
+- Preserved the original extracted text without modification.
+
+Output
+- The 10 representative chunks were successfully exported to results/chunk_samples.md.
+
+Each sample includes:
+- Chunk ID
+- Document title
+- Source filename
+- PDF page number
+- Chunking strategy
+- Chunk length in characters
+- Full chunk text
+
+Quality Inspection
+- Manually inspected the exported Markdown document and confirmed that the samples are present and readable.
+
+Known Limitations
+- 10 samples do not capture every possible chunking or extraction defect.
+- Evenly spaced sampling does not guarantee coverage of every section.
+- The samples preserve existing extraction and chunking defects.
+
+Conclusion
+- The exported Markdown document allows another person to inspect and compare both chunking strategies without running the code.
