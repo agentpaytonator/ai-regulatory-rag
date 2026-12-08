@@ -152,11 +152,11 @@ def display_results(results, strategy):
 
 # Define the same 5 questions used for lexical retrieval.
 test_questions = [
-    "What are the 4 core functions of the AI Risk Management Framework?",
-    "What is the purpose of the AI Risk Management Framework?",
-    "What are the characteristics of trustworthy AI?",
-    "What is the purpose of the Govern function?",
-    "How does the AI RMF define risk?"
+    "What is the goal of the AI Risk Management Framework?"
+    "What are the characteristics of trustworthy AI systems?"
+    "What are the 4 functions of the AI Risk Management Framework Core?"
+    "Is the AI Risk Management Framework mandatory?"
+    "What does the Govern function do?"
 ]
 
 # Evaluate semantic retrieval for each question.
