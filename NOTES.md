@@ -106,3 +106,35 @@ Known Limitations
 
 Conclusion
 - The exported Markdown document allows another person to inspect and compare both chunking strategies without running the code.
+
+
+## Retrieving Chunks
+
+Fixed-size Retrieval
+- 4/5 successful questions
+
+Paragraph-aware Retrieval
+- 4/5 successful questions
+
+Observation
+- Both chunking strategies achieved an 80% hit rate.
+- Both chunking strategies failed to retrieve the definition of risk.
+- High lexical relevance scores do not necessarily indicate meaningful relevance.
+- Paragraph-aware chunking achieved the same hit rate with 12% fewer chunks.
+- Common words can cause irrelevant passages to rank highly.
+
+Conclusion
+- The lexical retrieval baseline provides a starting point for evaluating semantic retrieval. Both chunking strategies performed equally well on the 5 test questions under the manual Hit Rate crierion.
+
+
+## Semantic Retrieval Baseline
+### Configuration
+- Embedding model: all-MiniLM-L6-v2
+- Embedding dimensions: 384
+- Embedding normalization: Enabled
+- Vector index: NumPy-based flat index
+- Similarity metric: Cosine similarity
+- Fixed-size indexed chunks: 150 chunks
+- Paragraph-aware indexed chunks: 132 chunks
+- Number of test questions: 5
+- Top-k: 5
