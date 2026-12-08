@@ -28,3 +28,32 @@ In GitBash, enter the command 'python -m pytest'.
 
 ## Source
 The regulatory documents used by this project are sourced from publicly available regulatory materials. These documents are used as the source material for the RAG system.
+
+
+## Embedding Model and Vector Index
+### Embedding Configuration
+- Library: Sentence Transformers
+- Model: sentence-transformers/all-MiniLM-L6-v2
+- Embedding dimensions: 384
+- Normalization: True
+- Vecotr data type: float32
+
+### Vector Index Configuration
+- Index type: NumPy-based flat vector index
+- Storage: Local, in-memory
+- Similarity metric: Cosine similarity
+- Search method: Exact exhaustive search
+- Fixed-size indexed vectors: 150
+- Paragraph-aware indexed vectors: 132
+- Default top-k: 5
+
+### Workflow
+Document chunks -> Embeddings -> Vector index -> Question embedding -> Cosine similarity -> Top-k relevant chunks
+
+### Design Rationale
+- The all-MiniLM-L6-v2 model provides lightweight semantic embeddings suitable for local retrieval.
+- A NumPy-based flat vector index was selected because the document collection is small. This keeps the implementation simple and avoids unnecessary vector database dependencies.
+- The vecotr indexes are rebuild in memory each time the retrieval script runs.
+
+### Run Semantic Retrieval
+From the repository root: python src/retrieve_semantic.py
