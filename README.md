@@ -57,3 +57,17 @@ Document chunks -> Embeddings -> Vector index -> Question embedding -> Cosine si
 
 ### Run Semantic Retrieval
 From the repository root: python src/retrieve_semantic.py
+
+
+## Local Model Experiment
+- Gemma 3 4B was evaluated locally using Ollama on an NVIDIA RTX 4070 with 8 GB of VRAM.
+- The experiment measured model specifications, quantization, memory consumption, cold-start latency, warm-start latency, and token generation speed.
+- Detailed results are available in Local Model Benchmark.
+
+### Reproducing the experiment using GitBash
+- ollama ps
+- ollama run gemma3:4b --verbose "Explain the difference between dense and sparse retrieval in 3 sentences."
+- ollama ps
+- ollama stop gemma3:4b
+- ollama ps
+- ollama run gemma3:4b --verbose "Explain the difference between dense and sparse retrieval in 3 sentences."

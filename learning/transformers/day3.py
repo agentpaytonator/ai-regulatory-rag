@@ -1,3 +1,4 @@
+# Import PyTorch to work with tensors and train neural networks.
 import torch
 
 # Define embeddings for 3 tokens, with each token represented as an 3-entry row vector.

@@ -5,7 +5,7 @@ import re
 import ollama
 
 # Import the semantic retrieval function and paragraph-aware index.
-from retrieve_semantic import retrieve_semantic, paragraph_index
+from retrieve_semantic import retrieve_semantic, fixed_index, paragraph_index
 
 # Define the language model to use for answer generation.
 model_name = "qwen2.5:7b"
@@ -105,9 +105,9 @@ def validate_citations(answer, results):
 
 
 # Create a function to generate a grounded answer.
-def generate_answer(question):
+def generate_answer(question, index = paragraph_index):
     # Retrieve the top 5 semantically relevant chunks.
-    result = retrieve_semantic(question, paragraph_index, k=5)
+    result = retrieve_semantic(question, index, k=5)
 
     # Convert the retrieved chunks into formatted evidence.
     evidence = format_evidence(result)

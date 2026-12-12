@@ -3,8 +3,9 @@ text = "cringe"
 
 # Create a vocabulary for unique characters in alphabetical order.
 vocab = sorted(set(text))
-# Assign each character a numerical ID, then convert the text into token IDs.
+# Assign each character a numerical ID.
 str_to_int = {character: i for i, character in enumerate(vocab)}
+# Convert the text into token IDs.
 tokens = [str_to_int[character] for character in text]
 
 print("Vocabulary:", vocab)

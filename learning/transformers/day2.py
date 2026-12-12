@@ -1,11 +1,11 @@
 # Import PyTorch to work with tensors and train neural networks.
 import torch
-# torch.nn contains tools for building neural network models.
+# torch.nn contains tools for creating neural network models.
 import torch.nn as nn
 
 # Define the training text that the model will learn from.
 text = "hello hello hello"
-
+ 
 # Create a vocabulary for unique characters in alphabetical order.
 vocab = sorted(set(text))
 # vocab_size represents the number of possible tokens.
@@ -76,7 +76,7 @@ for step in range(1000):
     loss = loss_fn(logits, y)
 
     # Gradients indicate how the parameters affect the loss.
-    # Clear gradients left from the previous training iteration.
+    # Clears gradients left from the previous training iteration.
     optimizer.zero_grad()
     # Caculate gradients of the loss backwards.
     loss.backward()

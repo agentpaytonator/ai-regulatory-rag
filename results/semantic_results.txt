@@ -1,0 +1,1192 @@
+Embedding model loaded successfully.
+Embedding dimensions:  384
+Fixed-size chunks loaded:  150
+Paragraph-aware chunks loaded:  132
+Fixed-size embedding shape:  (150, 384)
+Paragraph-aware embedding shape:  (132, 384)
+Fixed-size indexed vectors:  150
+Paragraph-aware indexed vectors:  132
+Fixed-size results:  5
+Paragraph-aware results:  5
+Highest fixed-size similarity:  0.8089966773986816
+Highest paragraph-aware similarity:  0.8057857155799866
+
+============================================================
+Question:  What are the 4 core functions of the AI Risk Management Framework?
+
+============================================================
+Strategy:  Fixed-size
+
+Rank:  1
+Similarity score:  0.809
+Chunk ID:  fixed_25_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  25
+Text:  hroughout the other three functions.
+Risk management should be continuous, timely, and performed throughout the AI system
+lifecycle dimensions. AI RMF Core functions should be carried out in a way that reflects
+diverse and multidisciplinary perspectives, potentially including the views of AI actors out-
+side the organization. Having a diverse team contributes to more open sharing of ideas and
+assumptions about purposes and functions of the technology being designed, developed,
+Page 20
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.8058
+Chunk ID:  fixed_25_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  25
+Text:  NIST AI 100-1 AI RMF 1.0
+Part 2: Core and Profiles
+5. AI RMF Core
+The AI RMF Core provides outcomes and actions that enable dialogue, understanding, and
+activities to manage AI risks and responsibly develop trustworthy AI systems. As illus-
+trated in Figure 5, the Core is composed of four functions: GOVERN , MAP, MEASURE ,
+and MANAGE . Each of these high-level functions is broken down into categories and sub-
+categories. Categories and subcategories are subdivided into specific actions and outcomes.
+Actions do not constitute a checklist, nor are they necessarily an ordered set of steps.
+Fig. 5. Functions organize AI risk management activities at their highest level to govern, map,
+measure, and manage AI risks. Governance is designed to be a cross-cutting function to inform
+and be infused throughout the other three functions.
+Risk management should be continuous, timely, and performed throughout the AI system
+lifecycle dimensions. AI RMF Core functions should be carried out in a way tha
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7376
+Chunk ID:  fixed_8_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  8
+Text:  NIST AI 100-1 AI RMF 1.0
+valid and reliable, safe, secure and resilient, accountable and transparent, explainable and
+interpretable, privacy enhanced, and fair with their harmful biases managed.
+Part 2 comprises the “Core” of the Framework. It describes four specific functions to help
+organizations address the risks of AI systems in practice. These functions – GOVERN ,
+MAP, MEASURE , and MANAGE – are broken down further into categories and subcate-
+gories. While GOVERN applies to all stages of organizations’ AI risk management pro-
+cesses and procedures, the MAP, MEASURE , and MANAGE functions can be applied in AI
+system-specific contexts and at specific stages of the AI lifecycle.
+Additional resources related to the Framework are included in the AI RMF Playbook,
+which is available via the NIST AI RMF website:
+https://www.nist.gov/itl/ai-risk-management-framework.
+Development of the AI RMF by NIST in collaboration with the private and public sec-
+tors is directed and consistent with it
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.729
+Chunk ID:  fixed_47_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  47
+Text:  hnical depth to
+be useful to practitioners. The AI RMF should allow for communication of AI risks
+across an organization, between organizations, with customers, and to the public at
+large.
+4. Provide common language and understanding to manage AI risks. The AI RMF
+should offer taxonomy, terminology, definitions, metrics, and characterizations for
+AI risk.
+5. Be easily usable and fit well with other aspects of risk management. Use of the
+Framework should be intuitive and readily adaptable as part of an organization’s
+broader risk management strategy and processes. It should be consistent or aligned
+with other approaches to managing AI risks.
+6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI
+RMF should be universally applicable to any AI technology and to context-specific
+use cases.
+7. Be outcome-focused and non-prescriptive. The Framework should provide a catalog
+of outcomes and approaches rather than prescribe one-size-fits-all requirements.
+8. Take 
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.7189
+Chunk ID:  fixed_37_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  37
+Text:  NIST AI 100-1 AI RMF 1.0
+Practices related to managing AI risks are described in the NIST AI RMF Playbook. Table
+4 lists the MANAGE function’s categories and subcategories.
+Table 4: Categories and subcategories for the MANAGE function.
+MANAGE 1: AI
+risks based on
+assessments and
+other analytical
+output from the
+MAP and MEASURE
+functions are
+prioritized,
+responded to, and
+managed.
+MANAGE 1.1: A determination is made as to whether the AI
+system achieves its intended purposes and stated objectives and
+whether its development or deployment should proceed.
+MANAGE 1.2: Treatment of documented AI risks is prioritized
+based on impact, likelihood, and available resources or methods.
+MANAGE 1.3: Responses to the AI risks deemed high priority, as
+identified by the MAP function, are developed, planned, and doc-
+umented. Risk response options can include mitigating, transfer-
+ring, avoiding, or accepting.
+MANAGE 1.4: Negative residual risks (defined as the sum of all
+unmitigated risks) to both down
+------------------------------------------------------------
+
+============================================================
+Strategy:  Paragraph-aware
+
+Rank:  1
+Similarity score:  0.8058
+Chunk ID:  paragraph_25_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  25
+Text:  NIST AI 100-1 AI RMF 1.0
+Part 2: Core and Profiles
+5. AI RMF Core
+The AI RMF Core provides outcomes and actions that enable dialogue, understanding, and
+activities to manage AI risks and responsibly develop trustworthy AI systems. As illus-
+trated in Figure 5, the Core is composed of four functions: GOVERN , MAP, MEASURE ,
+and MANAGE . Each of these high-level functions is broken down into categories and sub-
+categories. Categories and subcategories are subdivided into specific actions and outcomes.
+Actions do not constitute a checklist, nor are they necessarily an ordered set of steps.
+Fig. 5. Functions organize AI risk management activities at their highest level to govern, map,
+measure, and manage AI risks. Governance is designed to be a cross-cutting function to inform
+and be infused throughout the other three functions.
+Risk management should be continuous, timely, and performed throughout the AI system
+lifecycle dimensions. AI RMF Core functions should be carried out in a way tha
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7519
+Chunk ID:  paragraph_47_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  47
+Text:  common language and understanding to manage AI risks. The AI RMF
+should offer taxonomy, terminology, definitions, metrics, and characterizations for
+AI risk.
+5. Be easily usable and fit well with other aspects of risk management. Use of the
+Framework should be intuitive and readily adaptable as part of an organization’s
+broader risk management strategy and processes. It should be consistent or aligned
+with other approaches to managing AI risks.
+6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI
+RMF should be universally applicable to any AI technology and to context-specific
+use cases.
+7. Be outcome-focused and non-prescriptive. The Framework should provide a catalog
+of outcomes and approaches rather than prescribe one-size-fits-all requirements.
+8. Take advantage of and foster greater awareness of existing standards, guidelines, best
+practices, methodologies, and tools for managing AI risks – as well as illustrate the
+need for additional, improved re
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7376
+Chunk ID:  paragraph_8_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  8
+Text:  NIST AI 100-1 AI RMF 1.0
+valid and reliable, safe, secure and resilient, accountable and transparent, explainable and
+interpretable, privacy enhanced, and fair with their harmful biases managed.
+Part 2 comprises the “Core” of the Framework. It describes four specific functions to help
+organizations address the risks of AI systems in practice. These functions – GOVERN ,
+MAP, MEASURE , and MANAGE – are broken down further into categories and subcate-
+gories. While GOVERN applies to all stages of organizations’ AI risk management pro-
+cesses and procedures, the MAP, MEASURE , and MANAGE functions can be applied in AI
+system-specific contexts and at specific stages of the AI lifecycle.
+Additional resources related to the Framework are included in the AI RMF Playbook,
+which is available via the NIST AI RMF website:
+https://www.nist.gov/itl/ai-risk-management-framework.
+Development of the AI RMF by NIST in collaboration with the private and public sec-
+tors is directed and consistent with it
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.7189
+Chunk ID:  paragraph_37_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  37
+Text:  NIST AI 100-1 AI RMF 1.0
+Practices related to managing AI risks are described in the NIST AI RMF Playbook. Table
+4 lists the MANAGE function’s categories and subcategories.
+Table 4: Categories and subcategories for the MANAGE function.
+MANAGE 1: AI
+risks based on
+assessments and
+other analytical
+output from the
+MAP and MEASURE
+functions are
+prioritized,
+responded to, and
+managed.
+MANAGE 1.1: A determination is made as to whether the AI
+system achieves its intended purposes and stated objectives and
+whether its development or deployment should proceed.
+MANAGE 1.2: Treatment of documented AI risks is prioritized
+based on impact, likelihood, and available resources or methods.
+MANAGE 1.3: Responses to the AI risks deemed high priority, as
+identified by the MAP function, are developed, planned, and doc-
+umented. Risk response options can include mitigating, transfer-
+ring, avoiding, or accepting.
+MANAGE 1.4: Negative residual risks (defined as the sum of all
+unmitigated risks) to both down
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.7114
+Chunk ID:  paragraph_28_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  28
+Text:  NIST AI 100-1 AI RMF 1.0
+Table 1: Categories and subcategories for the GOVERN function. (Continued)
+GOVERN 1.5: Ongoing monitoring and periodic review of the
+risk management process and its outcomes are planned and or-
+ganizational roles and responsibilities clearly defined, including
+determining the frequency of periodic review.
+GOVERN 1.6: Mechanisms are in place to inventory AI systems
+and are resourced according to organizational risk priorities.
+GOVERN 1.7: Processes and procedures are in place for decom-
+missioning and phasing out AI systems safely and in a man-
+ner that does not increase risks or decrease the organization’s
+trustworthiness.
+GOVERN 2:
+Accountability
+structures are in
+place so that the
+appropriate teams
+and individuals are
+empowered,
+responsible, and
+trained for mapping,
+measuring, and
+managing AI risks.
+GOVERN 2.1: Roles and responsibilities and lines of communi-
+cation related to mapping, measuring, and managing AI risks are
+documented and are clear to individua
+------------------------------------------------------------
+
+============================================================
+Question:  What is the purpose of the AI Risk Management Framework?
+
+============================================================
+Strategy:  Fixed-size
+
+Rank:  1
+Similarity score:  0.7354
+Chunk ID:  fixed_47_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  47
+Text:  hnical depth to
+be useful to practitioners. The AI RMF should allow for communication of AI risks
+across an organization, between organizations, with customers, and to the public at
+large.
+4. Provide common language and understanding to manage AI risks. The AI RMF
+should offer taxonomy, terminology, definitions, metrics, and characterizations for
+AI risk.
+5. Be easily usable and fit well with other aspects of risk management. Use of the
+Framework should be intuitive and readily adaptable as part of an organization’s
+broader risk management strategy and processes. It should be consistent or aligned
+with other approaches to managing AI risks.
+6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI
+RMF should be universally applicable to any AI technology and to context-specific
+use cases.
+7. Be outcome-focused and non-prescriptive. The Framework should provide a catalog
+of outcomes and approaches rather than prescribe one-size-fits-all requirements.
+8. Take 
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7238
+Chunk ID:  fixed_25_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  25
+Text:  hroughout the other three functions.
+Risk management should be continuous, timely, and performed throughout the AI system
+lifecycle dimensions. AI RMF Core functions should be carried out in a way that reflects
+diverse and multidisciplinary perspectives, potentially including the views of AI actors out-
+side the organization. Having a diverse team contributes to more open sharing of ideas and
+assumptions about purposes and functions of the technology being designed, developed,
+Page 20
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.722
+Chunk ID:  fixed_6_4
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  6
+Text:  es.
+AI risk management is a key component of responsible development and use of AI sys-
+tems. Responsible AI practices can help align the decisions about AI system design, de-
+velopment, and uses with intended aim and values. Core concepts in responsible AI em-
+phasize human centricity, social responsibility, and sustainability. AI risk management can
+drive responsible uses and practices by prompting organizations and their internal teams
+who design, develop, and deploy AI to think more critically about context and potential
+or unexpected negative and positive impacts. Understanding and managing the risks of AI
+systems will help to enhance trustworthiness, and in turn, cultivate public trust.
+Page 1
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.7134
+Chunk ID:  fixed_13_3
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  13
+Text:  tly impacts end users or affected individuals and communities. Documenting residual
+risks will call for the system provider to fully consider the risks of deploying the AI product
+and will inform end users about potential negative impacts of interacting with the system.
+1.2.4 Organizational Integration and Management of Risk
+AI risks should not be considered in isolation. Different AI actors have different responsi-
+bilities and awareness depending on their roles in the lifecycle. For example, organizations
+developing an AI system often will not have information about how the system may be
+used. AI risk management should be integrated and incorporated into broader enterprise
+risk management strategies and processes. Treating AI risks along with other critical risks,
+such as cybersecurity and privacy, will yield a more integrated outcome and organizational
+efficiencies.
+The AI RMF may be utilized along with related guidance and frameworks for managing
+AI system risks or broader enterpri
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.7122
+Chunk ID:  fixed_1_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  1
+Text:  NIST AI 100-1
+Artificial Intelligence Risk Management
+Framework (AI RMF 1.0)
+
+------------------------------------------------------------
+
+============================================================
+Strategy:  Paragraph-aware
+
+Rank:  1
+Similarity score:  0.7628
+Chunk ID:  paragraph_47_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  47
+Text:  common language and understanding to manage AI risks. The AI RMF
+should offer taxonomy, terminology, definitions, metrics, and characterizations for
+AI risk.
+5. Be easily usable and fit well with other aspects of risk management. Use of the
+Framework should be intuitive and readily adaptable as part of an organization’s
+broader risk management strategy and processes. It should be consistent or aligned
+with other approaches to managing AI risks.
+6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI
+RMF should be universally applicable to any AI technology and to context-specific
+use cases.
+7. Be outcome-focused and non-prescriptive. The Framework should provide a catalog
+of outcomes and approaches rather than prescribe one-size-fits-all requirements.
+8. Take advantage of and foster greater awareness of existing standards, guidelines, best
+practices, methodologies, and tools for managing AI risks – as well as illustrate the
+need for additional, improved re
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7126
+Chunk ID:  paragraph_36_3
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  36
+Text:  will be in place. Framework users will have enhanced capacity to man-
+age the risks of deployed AI systems and to allocate risk management resources based on
+assessed and prioritized risks. It is incumbent on Framework users to continue to apply
+the MANAGE function to deployed AI systems as methods, contexts, risks, and needs or
+expectations from relevant AI actors evolve over time.
+Page 31
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7122
+Chunk ID:  paragraph_1_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  1
+Text:  NIST AI 100-1
+Artificial Intelligence Risk Management
+Framework (AI RMF 1.0)
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.6975
+Chunk ID:  paragraph_8_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  8
+Text:  NIST AI 100-1 AI RMF 1.0
+valid and reliable, safe, secure and resilient, accountable and transparent, explainable and
+interpretable, privacy enhanced, and fair with their harmful biases managed.
+Part 2 comprises the “Core” of the Framework. It describes four specific functions to help
+organizations address the risks of AI systems in practice. These functions – GOVERN ,
+MAP, MEASURE , and MANAGE – are broken down further into categories and subcate-
+gories. While GOVERN applies to all stages of organizations’ AI risk management pro-
+cesses and procedures, the MAP, MEASURE , and MANAGE functions can be applied in AI
+system-specific contexts and at specific stages of the AI lifecycle.
+Additional resources related to the Framework are included in the AI RMF Playbook,
+which is available via the NIST AI RMF website:
+https://www.nist.gov/itl/ai-risk-management-framework.
+Development of the AI RMF by NIST in collaboration with the private and public sec-
+tors is directed and consistent with it
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.6971
+Chunk ID:  paragraph_9_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  9
+Text:  d of
+occurrence (Adapted from: OMB Circular A-130:2016). Negative impact or harm can be
+experienced by individuals, groups, communities, organizations, society, the environment,
+and the planet.
+“Risk management refers to coordinated activities to direct and control an organiza-
+tion with regard to risk” (Source: ISO 31000:2018).
+While risk management processes generally address negative impacts, this Framework of-
+fers approaches to minimize anticipated negative impacts of AI systems and identify op-
+portunities to maximize positive impacts. Effectively managing the risk of potential harms
+could lead to more trustworthy AI systems and unleash potential benefits to people (individ-
+uals, communities, and society), organizations, and systems/ecosystems. Risk management
+can enable AI developers and users to understand impacts and account for the inherent lim-
+itations and uncertainties in their models and systems, which in turn can improve overall
+system performance and trustworthiness an
+------------------------------------------------------------
+
+============================================================
+Question:  What are the characteristics of trustworthy AI?
+
+============================================================
+Strategy:  Fixed-size
+
+Rank:  1
+Similarity score:  0.775
+Chunk ID:  fixed_17_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  17
+Text:  d transparency also relate to the processes and activities internal
+to an AI system and its external setting. Neglecting these characteristics can increase the
+probability and magnitude of negative consequences.
+Fig. 4. Characteristics of trustworthy AI systems. Valid & Reliable is a necessary condition of
+trustworthiness and is shown as the base for other trustworthiness characteristics. Accountable &
+Transparent is shown as a vertical box because it relates to all other characteristics.
+Trustworthiness characteristics (shown in Figure 4) are inextricably tied to social and orga-
+nizational behavior, the datasets used by AI systems, selection of AI models and algorithms
+and the decisions made by those who build them, and the interactions with the humans who
+provide insight from and oversight of such systems. Human judgment should be employed
+when deciding on the specific metrics related to AI trustworthiness characteristics and the
+precise threshold values for those metrics.
+Addressin
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7583
+Chunk ID:  fixed_17_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  17
+Text:  NIST AI 100-1 AI RMF 1.0
+3. AI Risks and Trustworthiness
+For AI systems to be trustworthy, they often need to be responsive to a multiplicity of cri-
+teria that are of value to interested parties. Approaches which enhance AI trustworthiness
+can reduce negative AI risks. This Framework articulates the following characteristics of
+trustworthy AI and offers guidance for addressing them. Characteristics of trustworthy AI
+systems include: valid and reliable, safe, secure and resilient, accountable and trans-
+parent, explainable and interpretable, privacy-enhanced, and fair with harmful bias
+managed. Creating trustworthy AI requires balancing each of these characteristics based
+on the AI system’s context of use. While all characteristics are socio-technical system at-
+tributes, accountability and transparency also relate to the processes and activities internal
+to an AI system and its external setting. Neglecting these characteristics can increase the
+probability and magnitude of negative co
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7165
+Chunk ID:  fixed_18_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  18
+Text:  h and diversity of
+input from interested parties and relevant AI actors throughout the AI lifecycle can en-
+hance opportunities for informing contextually sensitive evaluations, and for identifying
+AI system benefits and positive impacts. These practices can increase the likelihood that
+risks arising in social contexts are managed appropriately.
+Understanding and treatment of trustworthiness characteristics depends on an AI actor’s
+particular role within the AI lifecycle. For any given AI system, an AI designer or developer
+may have a different perception of the characteristics than the deployer.
+Trustworthiness characteristics explained in this document influence each other.
+Highly secure but unfair systems, accurate but opaque and uninterpretable systems,
+and inaccurate but secure, privacy-enhanced, and transparent systems are all unde-
+sirable. A comprehensive approach to risk management calls for balancing tradeoffs
+among the trustworthiness characteristics. It is the joint respons
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.6992
+Chunk ID:  fixed_7_4
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  7
+Text:  k and supporting resources will be updated, expanded, and improved based
+on evolving technology, the standards landscape around the world, and AI community ex-
+perience and feedback. NIST will continue to align the AI RMF and related guidance with
+applicable international standards, guidelines, and practices. As the AI RMF is put into
+use, additional lessons will be learned to inform future updates and additional resources.
+The Framework is divided into two parts. Part 1 discusses how organizations can frame
+the risks related to AI and describes the intended audience. Next, AI risks and trustworthi-
+ness are analyzed, outlining the characteristics of trustworthy AI systems, which include
+Page 2
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.6974
+Chunk ID:  fixed_18_3
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  18
+Text:  cy-enhanced, and transparent systems are all unde-
+sirable. A comprehensive approach to risk management calls for balancing tradeoffs
+among the trustworthiness characteristics. It is the joint responsibility of all AI ac-
+tors to determine whether AI technology is an appropriate or necessary tool for a
+given context or purpose, and how to use it responsibly. The decision to commission
+or deploy an AI system should be based on a contextual assessment of trustworthi-
+ness characteristics and the relative risks, impacts, costs, and benefits, and informed
+by a broad set of interested parties.
+3.1 Valid and Reliable
+Validation is the “confirmation, through the provision of objective evidence, that the re-
+quirements for a specific intended use or application have been fulfilled” (Source: ISO
+9000:2015). Deployment of AI systems which are inaccurate, unreliable, or poorly gener-
+alized to data and settings beyond their training creates and increases negative AI risks and
+reduces trustworthin
+------------------------------------------------------------
+
+============================================================
+Strategy:  Paragraph-aware
+
+Rank:  1
+Similarity score:  0.78
+Chunk ID:  paragraph_17_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  17
+Text:  nsequences.
+Fig. 4. Characteristics of trustworthy AI systems. Valid & Reliable is a necessary condition of
+trustworthiness and is shown as the base for other trustworthiness characteristics. Accountable &
+Transparent is shown as a vertical box because it relates to all other characteristics.
+Trustworthiness characteristics (shown in Figure 4) are inextricably tied to social and orga-
+nizational behavior, the datasets used by AI systems, selection of AI models and algorithms
+and the decisions made by those who build them, and the interactions with the humans who
+provide insight from and oversight of such systems. Human judgment should be employed
+when deciding on the specific metrics related to AI trustworthiness characteristics and the
+precise threshold values for those metrics.
+Addressing AI trustworthiness characteristics individually will not ensure AI system trust-
+worthiness; tradeoffs are usually involved, rarely do all characteristics apply in every set-
+ting, and some will be 
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7583
+Chunk ID:  paragraph_17_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  17
+Text:  NIST AI 100-1 AI RMF 1.0
+3. AI Risks and Trustworthiness
+For AI systems to be trustworthy, they often need to be responsive to a multiplicity of cri-
+teria that are of value to interested parties. Approaches which enhance AI trustworthiness
+can reduce negative AI risks. This Framework articulates the following characteristics of
+trustworthy AI and offers guidance for addressing them. Characteristics of trustworthy AI
+systems include: valid and reliable, safe, secure and resilient, accountable and trans-
+parent, explainable and interpretable, privacy-enhanced, and fair with harmful bias
+managed. Creating trustworthy AI requires balancing each of these characteristics based
+on the AI system’s context of use. While all characteristics are socio-technical system at-
+tributes, accountability and transparency also relate to the processes and activities internal
+to an AI system and its external setting. Neglecting these characteristics can increase the
+probability and magnitude of negative co
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7422
+Chunk ID:  paragraph_5_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  5
+Text:  ith those building and using the
+models separated from those verifying and validating the models. 11
+Fig. 4 Characteristics of trustworthy AI systems. Valid & Reliable is a necessary
+condition of trustworthiness and is shown as the base for other trustworthi-
+ness characteristics. Accountable & Transparent is shown as a vertical box
+because it relates to all other characteristics. 12
+Fig. 5 Functions organize AI risk management activities at their highest level to
+govern, map, measure, and manage AI risks. Governance is designed to be
+a cross-cutting function to inform and be infused throughout the other three
+functions. 20
+Page ii
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.74
+Chunk ID:  paragraph_18_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  18
+Text:   system benefits and positive impacts. These practices can increase the likelihood that
+risks arising in social contexts are managed appropriately.
+Understanding and treatment of trustworthiness characteristics depends on an AI actor’s
+particular role within the AI lifecycle. For any given AI system, an AI designer or developer
+may have a different perception of the characteristics than the deployer.
+Trustworthiness characteristics explained in this document influence each other.
+Highly secure but unfair systems, accurate but opaque and uninterpretable systems,
+and inaccurate but secure, privacy-enhanced, and transparent systems are all unde-
+sirable. A comprehensive approach to risk management calls for balancing tradeoffs
+among the trustworthiness characteristics. It is the joint responsibility of all AI ac-
+tors to determine whether AI technology is an appropriate or necessary tool for a
+given context or purpose, and how to use it responsibly. The decision to commission
+or deploy an
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.737
+Chunk ID:  paragraph_7_4
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  7
+Text:  orthi-
+ness are analyzed, outlining the characteristics of trustworthy AI systems, which include
+Page 2
+------------------------------------------------------------
+
+============================================================
+Question:  What is the purpose of the Govern function?
+
+============================================================
+Strategy:  Fixed-size
+
+Rank:  1
+Similarity score:  0.4849
+Chunk ID:  fixed_26_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  26
+Text:  se functions as best suits their needs for managing
+AI risks based on their resources and capabilities. Some organizations may choose
+to select from among the categories and subcategories; others may choose and have
+the capacity to apply all categories and subcategories. Assuming a governance struc-
+ture is in place, functions may be performed in any order across the AI lifecycle as
+deemed to add value by a user of the framework. After instituting the outcomes in
+GOVERN , most users of the AI RMF would start with the MAP function and con-
+tinue to MEASURE or MANAGE . However users integrate the functions, the process
+should be iterative, with cross-referencing between functions as necessary. Simi-
+larly, there are categories and subcategories with elements that apply to multiple
+functions, or that logically should take place before certain subcategory decisions.
+5.1 Govern
+The GOVERN function:
+• cultivates and implements a culture of risk management within organizations design-
+ing, de
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.4058
+Chunk ID:  fixed_27_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  27
+Text:  ational
+culture. Management aligns the technical aspects of AI risk management to policies and
+operations. Documentation can enhance transparency, improve human review processes,
+and bolster accountability in AI system teams.
+After putting in place the structures, systems, processes, and teams described in the GOV-
+ERN function, organizations should benefit from a purpose-driven culture focused on risk
+understanding and management. It is incumbent on Framework users to continue to ex-
+ecute the GOVERN function as knowledge, cultures, and needs or expectations from AI
+actors evolve over time.
+Practices related to governing AI risks are described in the NIST AI RMF Playbook. Table
+1 lists the GOVERN function’s categories and subcategories.
+Table 1: Categories and subcategories for the GOVERN function.
+GOVERN 1:
+Policies, processes,
+procedures, and
+practices across the
+organization related
+to the mapping,
+measuring, and
+managing of AI
+risks are in place,
+transparent, and
+implemented
+effec
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.4005
+Chunk ID:  fixed_27_3
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  27
+Text:   function.
+GOVERN 1:
+Policies, processes,
+procedures, and
+practices across the
+organization related
+to the mapping,
+measuring, and
+managing of AI
+risks are in place,
+transparent, and
+implemented
+effectively.
+GOVERN 1.1: Legal and regulatory requirements involving AI
+are understood, managed, and documented.
+GOVERN 1.2: The characteristics of trustworthy AI are inte-
+grated into organizational policies, processes, procedures, and
+practices.
+GOVERN 1.3: Processes, procedures, and practices are in place
+to determine the needed level of risk management activities based
+on the organization’s risk tolerance.
+GOVERN 1.4: The risk management process and its outcomes are
+established through transparent policies, procedures, and other
+controls based on organizational risk priorities.
+Categories Subcategories
+Continued on next page
+Page 22
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.3918
+Chunk ID:  fixed_28_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  28
+Text:  NIST AI 100-1 AI RMF 1.0
+Table 1: Categories and subcategories for the GOVERN function. (Continued)
+GOVERN 1.5: Ongoing monitoring and periodic review of the
+risk management process and its outcomes are planned and or-
+ganizational roles and responsibilities clearly defined, including
+determining the frequency of periodic review.
+GOVERN 1.6: Mechanisms are in place to inventory AI systems
+and are resourced according to organizational risk priorities.
+GOVERN 1.7: Processes and procedures are in place for decom-
+missioning and phasing out AI systems safely and in a man-
+ner that does not increase risks or decrease the organization’s
+trustworthiness.
+GOVERN 2:
+Accountability
+structures are in
+place so that the
+appropriate teams
+and individuals are
+empowered,
+responsible, and
+trained for mapping,
+measuring, and
+managing AI risks.
+GOVERN 2.1: Roles and responsibilities and lines of communi-
+cation related to mapping, measuring, and managing AI risks are
+documented and are clear to individua
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.3763
+Chunk ID:  fixed_29_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  29
+Text:  ed to
+AI risks.
+GOVERN 5.2: Mechanisms are established to enable the team
+that developed or deployed AI systems to regularly incorporate
+adjudicated feedback from relevant AI actors into system design
+and implementation.
+GOVERN 6: Policies
+and procedures are
+in place to address
+AI risks and benefits
+arising from
+third-party software
+and data and other
+supply chain issues.
+GOVERN 6.1: Policies and procedures are in place that address
+AI risks associated with third-party entities, including risks of in-
+fringement of a third-party’s intellectual property or other rights.
+GOVERN 6.2: Contingency processes are in place to handle
+failures or incidents in third-party data or AI systems deemed to
+be high-risk.
+Categories Subcategories
+5.2 Map
+The MAP function establishes the context to frame risks related to an AI system. The AI
+lifecycle consists of many interdependent activities involving a diverse set of actors (See
+Figure 3). In practice, AI actors in charge of one part of the process oft
+------------------------------------------------------------
+
+============================================================
+Strategy:  Paragraph-aware
+
+Rank:  1
+Similarity score:  0.5135
+Chunk ID:  paragraph_26_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  26
+Text:  choose and have
+the capacity to apply all categories and subcategories. Assuming a governance struc-
+ture is in place, functions may be performed in any order across the AI lifecycle as
+deemed to add value by a user of the framework. After instituting the outcomes in
+GOVERN , most users of the AI RMF would start with the MAP function and con-
+tinue to MEASURE or MANAGE . However users integrate the functions, the process
+should be iterative, with cross-referencing between functions as necessary. Simi-
+larly, there are categories and subcategories with elements that apply to multiple
+functions, or that logically should take place before certain subcategory decisions.
+5.1 Govern
+The GOVERN function:
+• cultivates and implements a culture of risk management within organizations design-
+ing, developing, deploying, evaluating, or acquiring AI systems;
+• outlines processes, documents, and organizational schemes that anticipate, identify,
+and manage the risks a system can pose, including to us
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.43
+Chunk ID:  paragraph_27_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  27
+Text:  ility in AI system teams.
+After putting in place the structures, systems, processes, and teams described in the GOV-
+ERN function, organizations should benefit from a purpose-driven culture focused on risk
+understanding and management. It is incumbent on Framework users to continue to ex-
+ecute the GOVERN function as knowledge, cultures, and needs or expectations from AI
+actors evolve over time.
+Practices related to governing AI risks are described in the NIST AI RMF Playbook. Table
+1 lists the GOVERN function’s categories and subcategories.
+Table 1: Categories and subcategories for the GOVERN function.
+GOVERN 1:
+Policies, processes,
+procedures, and
+practices across the
+organization related
+to the mapping,
+measuring, and
+managing of AI
+risks are in place,
+transparent, and
+implemented
+effectively.
+GOVERN 1.1: Legal and regulatory requirements involving AI
+are understood, managed, and documented.
+GOVERN 1.2: The characteristics of trustworthy AI are inte-
+grated into organizational polic
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.3927
+Chunk ID:  paragraph_28_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  28
+Text:  ls and teams throughout
+the organization.
+GOVERN 2.2: The organization’s personnel and partners receive
+AI risk management training to enable them to perform their du-
+ties and responsibilities consistent with related policies, proce-
+dures, and agreements.
+GOVERN 2.3: Executive leadership of the organization takes re-
+sponsibility for decisions about risks associated with AI system
+development and deployment.
+GOVERN 3:
+Workforce diversity,
+equity, inclusion,
+and accessibility
+processes are
+prioritized in the
+mapping,
+measuring, and
+managing of AI
+risks throughout the
+lifecycle.
+GOVERN 3.1: Decision-making related to mapping, measuring,
+and managing AI risks throughout the lifecycle is informed by a
+diverse team (e.g., diversity of demographics, disciplines, expe-
+rience, expertise, and backgrounds).
+GOVERN 3.2: Policies and procedures are in place to define and
+differentiate roles and responsibilities for human-AI configura-
+tions and oversight of AI systems.
+GOVERN 4:
+Organizational
+
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.3918
+Chunk ID:  paragraph_28_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  28
+Text:  NIST AI 100-1 AI RMF 1.0
+Table 1: Categories and subcategories for the GOVERN function. (Continued)
+GOVERN 1.5: Ongoing monitoring and periodic review of the
+risk management process and its outcomes are planned and or-
+ganizational roles and responsibilities clearly defined, including
+determining the frequency of periodic review.
+GOVERN 1.6: Mechanisms are in place to inventory AI systems
+and are resourced according to organizational risk priorities.
+GOVERN 1.7: Processes and procedures are in place for decom-
+missioning and phasing out AI systems safely and in a man-
+ner that does not increase risks or decrease the organization’s
+trustworthiness.
+GOVERN 2:
+Accountability
+structures are in
+place so that the
+appropriate teams
+and individuals are
+empowered,
+responsible, and
+trained for mapping,
+measuring, and
+managing AI risks.
+GOVERN 2.1: Roles and responsibilities and lines of communi-
+cation related to mapping, measuring, and managing AI risks are
+documented and are clear to individua
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.3707
+Chunk ID:  paragraph_29_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  29
+Text:  
+and implementation.
+GOVERN 6: Policies
+and procedures are
+in place to address
+AI risks and benefits
+arising from
+third-party software
+and data and other
+supply chain issues.
+GOVERN 6.1: Policies and procedures are in place that address
+AI risks associated with third-party entities, including risks of in-
+fringement of a third-party’s intellectual property or other rights.
+GOVERN 6.2: Contingency processes are in place to handle
+failures or incidents in third-party data or AI systems deemed to
+be high-risk.
+Categories Subcategories
+5.2 Map
+The MAP function establishes the context to frame risks related to an AI system. The AI
+lifecycle consists of many interdependent activities involving a diverse set of actors (See
+Figure 3). In practice, AI actors in charge of one part of the process often do not have full
+visibility or control over other parts and their associated contexts. The interdependencies
+between these activities, and among the relevant AI actors, can make it difficult to rel
+------------------------------------------------------------
+
+============================================================
+Question:  How does the AI RMF define risk?
+
+============================================================
+Strategy:  Fixed-size
+
+Rank:  1
+Similarity score:  0.7612
+Chunk ID:  fixed_47_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  47
+Text:  hnical depth to
+be useful to practitioners. The AI RMF should allow for communication of AI risks
+across an organization, between organizations, with customers, and to the public at
+large.
+4. Provide common language and understanding to manage AI risks. The AI RMF
+should offer taxonomy, terminology, definitions, metrics, and characterizations for
+AI risk.
+5. Be easily usable and fit well with other aspects of risk management. Use of the
+Framework should be intuitive and readily adaptable as part of an organization’s
+broader risk management strategy and processes. It should be consistent or aligned
+with other approaches to managing AI risks.
+6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI
+RMF should be universally applicable to any AI technology and to context-specific
+use cases.
+7. Be outcome-focused and non-prescriptive. The Framework should provide a catalog
+of outcomes and approaches rather than prescribe one-size-fits-all requirements.
+8. Take 
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7468
+Chunk ID:  fixed_9_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  9
+Text:  NIST AI 100-1 AI RMF 1.0
+Part 1: Foundational Information
+1. Framing Risk
+AI risk management offers a path to minimize potential negative impacts of AI systems,
+such as threats to civil liberties and rights, while also providing opportunities to maximize
+positive impacts. Addressing, documenting, and managing AI risks and potential negative
+impacts effectively can lead to more trustworthy AI systems.
+1.1 Understanding and Addressing Risks, Impacts, and Harms
+In the context of the AI RMF,risk refers to the composite measure of an event’s probability
+of occurring and the magnitude or degree of the consequences of the corresponding event.
+The impacts, or consequences, of AI systems can be positive, negative, or both and can
+result in opportunities or threats (Adapted from: ISO 31000:2018). When considering the
+negative impact of a potential event, risk is a function of 1) the negative impact, or magni-
+tude of harm, that would arise if the circumstance or event occurs and 2) the likelihoo
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7121
+Chunk ID:  fixed_1_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  1
+Text:  NIST AI 100-1
+Artificial Intelligence Risk Management
+Framework (AI RMF 1.0)
+
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.7001
+Chunk ID:  fixed_25_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  25
+Text:  hroughout the other three functions.
+Risk management should be continuous, timely, and performed throughout the AI system
+lifecycle dimensions. AI RMF Core functions should be carried out in a way that reflects
+diverse and multidisciplinary perspectives, potentially including the views of AI actors out-
+side the organization. Having a diverse team contributes to more open sharing of ideas and
+assumptions about purposes and functions of the technology being designed, developed,
+Page 20
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.6986
+Chunk ID:  fixed_6_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  6
+Text:  NIST AI 100-1 AI RMF 1.0
+Executive Summary
+Artificial intelligence (AI) technologies have significant potential to transform society and
+people’s lives – from commerce and health to transportation and cybersecurity to the envi-
+ronment and our planet. AI technologies can drive inclusive economic growth and support
+scientific advancements that improve the conditions of our world. AI technologies, how-
+ever, also pose risks that can negatively impact individuals, groups, organizations, commu-
+nities, society, the environment, and the planet. Like risks for other types of technology, AI
+risks can emerge in a variety of ways and can be characterized as long- or short-term, high-
+or low-probability, systemic or localized, and high- or low-impact.
+The AI RMF refers to an AI system as an engineered or machine-based system that
+can, for a given set of objectives, generate outputs such as predictions, recommenda-
+tions, or decisions influencing real or virtual environments. AI systems are desig
+------------------------------------------------------------
+
+============================================================
+Strategy:  Paragraph-aware
+
+Rank:  1
+Similarity score:  0.7468
+Chunk ID:  paragraph_9_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  9
+Text:  NIST AI 100-1 AI RMF 1.0
+Part 1: Foundational Information
+1. Framing Risk
+AI risk management offers a path to minimize potential negative impacts of AI systems,
+such as threats to civil liberties and rights, while also providing opportunities to maximize
+positive impacts. Addressing, documenting, and managing AI risks and potential negative
+impacts effectively can lead to more trustworthy AI systems.
+1.1 Understanding and Addressing Risks, Impacts, and Harms
+In the context of the AI RMF,risk refers to the composite measure of an event’s probability
+of occurring and the magnitude or degree of the consequences of the corresponding event.
+The impacts, or consequences, of AI systems can be positive, negative, or both and can
+result in opportunities or threats (Adapted from: ISO 31000:2018). When considering the
+negative impact of a potential event, risk is a function of 1) the negative impact, or magni-
+tude of harm, that would arise if the circumstance or event occurs and 2) the likelihoo
+------------------------------------------------------------
+
+Rank:  2
+Similarity score:  0.7462
+Chunk ID:  paragraph_47_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  47
+Text:  common language and understanding to manage AI risks. The AI RMF
+should offer taxonomy, terminology, definitions, metrics, and characterizations for
+AI risk.
+5. Be easily usable and fit well with other aspects of risk management. Use of the
+Framework should be intuitive and readily adaptable as part of an organization’s
+broader risk management strategy and processes. It should be consistent or aligned
+with other approaches to managing AI risks.
+6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI
+RMF should be universally applicable to any AI technology and to context-specific
+use cases.
+7. Be outcome-focused and non-prescriptive. The Framework should provide a catalog
+of outcomes and approaches rather than prescribe one-size-fits-all requirements.
+8. Take advantage of and foster greater awareness of existing standards, guidelines, best
+practices, methodologies, and tools for managing AI risks – as well as illustrate the
+need for additional, improved re
+------------------------------------------------------------
+
+Rank:  3
+Similarity score:  0.7202
+Chunk ID:  paragraph_15_2
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  15
+Text:  ity, the environment and the planet, and the
+economy.
+Successful risk management depends upon a sense of collective responsibility among AI
+actors shown in Figure 3. The AI RMF functions, described in Section 5, require diverse
+perspectives, disciplines, professions, and experiences. Diverse teams contribute to more
+open sharing of ideas and assumptions about the purposes and functions of technology –
+making these implicit aspects more explicit. This broader collective perspective creates
+opportunities for surfacing problems and identifying existing and emergent risks.
+Page 10
+------------------------------------------------------------
+
+Rank:  4
+Similarity score:  0.7127
+Chunk ID:  paragraph_12_3
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  12
+Text:  RMF can be used
+to manage risks and to document risk management processes.
+1.2.3 Risk Prioritization
+Attempting to eliminate negative risk entirely can be counterproductive in practice because
+not all incidents and failures can be eliminated. Unrealistic expectations about risk may
+lead organizations to allocate resources in a manner that makes risk triage inefficient or
+impractical or wastes scarce resources. A risk management culture can help organizations
+recognize that not all AI risks are the same, and resources can be allocated purposefully.
+Actionable risk management efforts lay out clear guidelines for assessing trustworthiness
+of each AI system an organization develops or deploys. Policies and resources should be
+prioritized based on the assessed risk level and potential impact of an AI system. The extent
+to which an AI system may be customized or tailored to the specific context of use by the
+AI deployer can be a contributing factor.
+Page 7
+------------------------------------------------------------
+
+Rank:  5
+Similarity score:  0.7121
+Chunk ID:  paragraph_1_1
+Document:  NIST AI Risk Management Framework (AI RMF 1.0)
+Source:  nist-ai-rmf.pdf
+Page:  1
+Text:  NIST AI 100-1
+Artificial Intelligence Risk Management
+Framework (AI RMF 1.0)
+------------------------------------------------------------
