@@ -89,3 +89,31 @@ Different model families may require different chat templates.
 Workflow:
 Structured Messages -> Apply Chat Template -> Tokenization -> Token Embeddings -> Transformer
 -> Logits -> Softmax -> Probabilities -> Token Selection
+
+
+## Summary of Distinctions
+### Concept, Category, and Purpose
+- SFT -> Training Approach -> Learn desired responses from supervised examples
+- LoRA -> Fine-tuning technique -> Train low-rank adapters weights
+- QLoRA -> Fine-tuning technique -> Train adapters with a quantized base model
+- GGUF -> File format -> Store models for efficient deployment
+- AWQ -> Quantization method -> Reduce weight precision while preserving accuracy
+- Chat Templates -> Input formatting -> Format messages for model inference
+
+
+## Overall Workflow
+Pretrained Model
+- Optional SFT using LoRA or QLoRA
+- Adapted Model
+- Deployment Preparation
+- Inference Runtime
+- Apply Chat Template to Messages
+- Tokenization
+- Response Generation
+
+
+## Conclusion
+- SFT, LoRA, and QLoRA are associated with model training and adaptation.
+- GGUF and AWQ are primarily associated with model storage, quantization, and deployment.
+- Chat templates determine how converation messages are formatted before inference.
+- These concepts address different aspects of the language model lifecycle and can be used together.
