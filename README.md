@@ -71,3 +71,23 @@ From the repository root: python src/retrieve_semantic.py
 - ollama stop gemma3:4b
 - ollama ps
 - ollama run gemma3:4b --verbose "Explain the difference between dense and sparse retrieval in 3 sentences."
+
+
+## Training Dataset Preparation
+A small supervised fine-tuning dataset was constructed from the NIST AI Risk Management Framework.
+- Total examples: 40
+- Training examples: 32
+- Validation examples: 8
+- Grounded answer examples: 32
+- Abstention examples: 8
+- Format: Conversational JSONL
+- Automated validation: Passed
+- Duplicate questions: 0
+- Cross-split question overlap: 0
+- Cross-split source ID overlap: 0
+
+The data set is designed to support grounded question answering, source citation, and appropriate abstention.
+
+See docs/training_dataset.md for dataset construction validation results, and limitations.
+
+Dataset preparation is complete. Actual model fine-tuning is outside the scope of this step.
