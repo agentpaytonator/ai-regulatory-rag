@@ -91,3 +91,19 @@ The data set is designed to support grounded question answering, source citation
 See docs/training_dataset.md for dataset construction validation results, and limitations.
 
 Dataset preparation is complete. Actual model fine-tuning is outside the scope of this step.
+
+
+## Conditional LoRA Fine-Tuning
+A proposed LoRA fine-tuniing experiment was designed using Gemma 3 1B IT and the prepared training dataset.
+- Training examples: 32
+- Validation examples: 8
+- Proposed LoRA rank: 8
+- Proposed LoRA alpha: 16
+- Proposed epochs: 3
+- Expected optimizer updates: 24
+- Fine-tuning status: Not performed
+- Evaluation status: Not measured
+
+Google Colab GPU availability could not be verified.
+
+See `docs/fine_tuning_experiment.md` for the proposed training procedure, evaluation methodolgy, environment blocker, and limitations.
